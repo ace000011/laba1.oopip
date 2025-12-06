@@ -1,0 +1,2 @@
+1;Иван Петров;+375291112233;ivan.petrov@example.com
+2;Анна Сидорова;+375441234567;anna.sidorova@example.com
